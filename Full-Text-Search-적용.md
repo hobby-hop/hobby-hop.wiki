@@ -196,31 +196,31 @@ Full-text index search 평균 소요 시간 0.3593ms
 
 ##### like 쿼리를 사용해서 검색한 경우 응답속도
 
-22ms
-29ms
-29ms
-21ms
-20ms
-33ms
-22ms
-22ms
-24ms
-38ms
+22ms  
+29ms  
+29ms  
+21ms  
+20ms  
+33ms  
+22ms  
+22ms  
+24ms  
+38ms  
 평균 27ms
 
 ##### Full Text Search 적용 후 응답속도
 
 쿼리 : and match (c1_0.title) against (? in boolean mode)>?
-15ms
-15ms
-12ms
-16ms
-12ms
-16ms
-12ms
-12ms
-11ms
-11ms
+15ms  
+15ms  
+12ms  
+16ms  
+12ms  
+16ms  
+12ms  
+12ms  
+11ms  
+11ms  
 평균 13.2ms
 
 결과 : 어플리케이션 응답속도 51.11% 단축.
