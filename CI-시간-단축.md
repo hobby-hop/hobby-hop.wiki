@@ -6,4 +6,4 @@
 
 ![캐시 적용 후](https://drive.google.com/file/d/1JeBp5nTOIzS_l7XcYRrXgb4GWQUf0OGp/view?usp=drive_link)
 ![캐시 적용 전](https://drive.google.com/file/d/134c_os5kD6cEezWBMlnppnp4DvKglMXi/view?usp=drive_link)
-![캐시가 작동되고 있는 모습](https://drive.google.com/file/d/1TravEcL0iI8T9eTwo3eE8npTv36WpgAI/view?usp=drive_link)
+![캐시가 작동되고 있는 모습](https://drive.google.com/file/d/1TravEcL0iI8T9eTwo3eE8npTv36WpgAI/view?usp=sharing)
