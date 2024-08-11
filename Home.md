@@ -1,6 +1,7 @@
 # Welcome to the hobby-hop wiki!
 
 ## 기술적 의사결정
+
 [AWS Mysql RDS VS 별도의 Mysql EC2 인스턴스
 ](https://github.com/hobby-hop/hobby-hop/wiki/AWS-Mysql-RDS-VS-%EB%B3%84%EB%8F%84%EC%9D%98-Mysql-EC2-%EC%9D%B8%EC%8A%A4%ED%84%B4%EC%8A%A4)  
 [Github Actions VS Jenkins](https://github.com/hobby-hop/hobby-hop/wiki/Github-Actions-VS-Jenkins)  
@@ -8,6 +9,8 @@
 [복합키 사용](https://github.com/hobby-hop/hobby-hop/wiki/%EB%B3%B5%ED%95%A9%ED%82%A4-%EC%82%AC%EC%9A%A9)  
 
 ## 트러블슈팅
+
+[Comment like](https://github.com/hobby-hop/hobby-hop/wiki/Comment-Like-%EA%B8%B0%EB%8A%A5)
 
 ## 성과
 
