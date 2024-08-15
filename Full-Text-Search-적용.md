@@ -1,8 +1,7 @@
-# 검색 성능 개선을 위해 Full Text Search 적용
-
 ## 필요성
 
 일반적으로 부분 검색시 사용하는 like구문에서 사용하는 와일드카드 %keyword%는 첫 시작 문자를 알 수 없기 때문에 인덱스를 타지 않는다. 검색 성능을 개선하고자 Full Text Search를 적용.
+[Mysql 공식문서](https://dev.mysql.com/doc/refman/8.4/en/index-btree-hash.html)
 
 검색하고자 하는 열에 Full Text Index를 설정해주면 문자열이 정해진 방법으로 분리되어 인덱스를 생성하고 빠르게 검색할 수 있다.
 
