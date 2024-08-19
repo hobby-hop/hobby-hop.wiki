@@ -10,7 +10,7 @@
 
 ## 트러블슈팅
 
-[내가 속한 모임리스트 조회시 발생한 N+1문제](https://github.com/hobby-hop/hobby-hop/wiki/%EB%82%B4%EA%B0%80-%EC%86%8D%ED%95%9C-%EB%AA%A8%EC%9E%84-%EC%A1%B0%ED%9A%8C%EC%8B%9C-%EB%B0%9C%EC%83%9D%ED%95%9C-N---1%EB%AC%B8%EC%A0%9C)  
+[내가 속한 모임리스트 조회시 발생한 N+1문제](https://github.com/hobby-hop/hobby-hop/wiki/%EB%82%B4%EA%B0%80-%EC%86%8D%ED%95%9C-%EB%AA%A8%EC%9E%84-%EC%A1%B0%ED%9A%8C%EC%8B%9C-%EB%B0%9C%EC%83%9D%ED%95%9C-N-1%EB%AC%B8%EC%A0%9C)  
 [Comment like](https://github.com/hobby-hop/hobby-hop/wiki/Comment-Like-%EA%B8%B0%EB%8A%A5)  
 [모임 카테고리](https://github.com/hobby-hop/hobby-hop/wiki/%EB%AA%A8%EC%9E%84-%EC%B9%B4%ED%85%8C%EA%B3%A0%EB%A6%AC-%EC%9E%90%EB%A3%8C%ED%98%95)
 
